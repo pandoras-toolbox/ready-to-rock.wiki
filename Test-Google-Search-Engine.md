@@ -1,0 +1,1 @@
+This is just a dummy page for demonstrating how a link to a test specification can be included in the Allure report.
